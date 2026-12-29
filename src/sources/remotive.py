@@ -3,7 +3,7 @@
 
 import httpx
 
-URL =  "https://removite.com/api/remote-jobs"
+URL =  "https://remotive.com/api/remote-jobs"
 
 
 #function for fetching jobs:
