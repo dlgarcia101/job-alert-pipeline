@@ -22,7 +22,7 @@ def fetch_jobs(limit = 10):
             'location': job['candidate_required_location'],
             'url':job['url'],
             'posted_date': job['publication_date'],
-            'source': 'removtive'
+            'source': 'remotive'
          }
          for job in jobs
     ]
